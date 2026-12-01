@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Display Finder</title>
+<style>
+body{background:#101827;color:white;font-family:Arial;padding:20px}
+input,select,button{width:100%;padding:14px;margin:10px 0;box-sizing:border-box}
+button{background:#1685ed;color:white;border:0}
+#result{white-space:pre-wrap;background:#26364d;padding:15px}
+</style>
+</head>
+<body>
+<h2>Neeraj Mobile Repair</h2>
+<h3>Display Finder</h3>
+<select id="brand">
+<option>Samsung</option><option>Vivo</option><option>Oppo</option>
+<option>Realme</option><option>Redmi</option><option>Motorola</option>
+<option>OnePlus</option><option>iPhone</option><option>Infinix</option>
+<option>Tecno</option><option>Poco</option><option>Itel</option><option>Nokia</option>
+</select>
+<input id="model" placeholder="Enter mobile model">
+<button onclick="searchDisplay()">Search Display</button>
+<p id="result">Enter a model to search.</p>
+<script>
+function searchDisplay(){
+let brand=document.getElementById("brand").value;
+let model=document.getElementById("model").value.trim();
+let result=document.getElementById("result");
+if(!model){result.textContent="Please enter a mobile model.";return;}
+result.textContent="Brand: "+brand+" | Model: "+model+" | Compatibility data not available yet. Please verify before fitting.";
+}
+</script>
+</body>
+</html>
